@@ -1,0 +1,30 @@
+# Virtual environment & dependencies
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets (critical)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Exclude heavy Transformer model folders (if still in your local models/ directory)
+models/*banglabert*
+models/*xlm*
+*.safetensors
+*.bin
+
+# Logs & OS/editor clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
